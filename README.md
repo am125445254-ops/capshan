@@ -1,11 +1,71 @@
-<div align="center">
+# ATELIER VÉRA — فروشگاه سه‌بعدی کاپشن لوکس
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+فروشگاه اینترنتی سه‌بعدی پوشاک لوکس زمستانی با طراحی فارسی (RTL)، رگال تعاملی WebGL ساخته‌شده با **Three.js** و تصاویر محلی استودیویی آماده برای انتشار روی GitHub و میزبانی در Vercel / Netlify / GitHub Pages.
 
-  <h1>Built with AI Studio</h2>
+## ویژگی‌ها
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **رگال سه‌بعدی تعاملی (Three.js):** کف استودیویی با نورپردازی گرم، پایه‌های برنزی، حرکت دوربین با ماوس (Parallax)، جابه‌جایی رگال با درگ/لمس، دکمه‌های کنترل و کارت پیش‌نمایش شناور.
+- **بررسی سه‌بعدی محصول (3D Inspection Modal):** چرخش زاویه با کشیدن روی تصویر، بازتاب نور پویا، بزرگنمایی، انتخاب سایز (`S`–`XL`) و مشخصات فنی.
+- **کلکسیون تعاملی:** ۸ فیلتر دسته‌بندی، جابه‌جایی بین نمای گرید و نمای رگال، تب‌های محصولات منتخب، جستجوی لحظه‌ای و لیست علاقه‌مندی‌ها.
+- **سبد خرید و پرداخت آزمایشی (Sandbox):** مدیریت تعداد، کد تخفیف `VERA10` (۱۰٪ تخفیف)، شبیه‌سازی وضعیت پرداخت و ذخیره تاریخچه سفارش‌ها در `localStorage`.
+- **تصاویر کاملاً محلی:** تمام ۶ تصویر استودیویی محصولات داخل `src/assets/images/` ذخیره شده و با ES Import توسط Vite باندل می‌شوند (بدون لینک خارجی شکننده).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## ساختار پوشه‌ها
 
-</div>
+```text
+.
+├── design/                 # فایل‌های طراحی اولیه Stitch
+├── index.html              # نقطه ورود HTML (RTL فارسی + فونت‌ها)
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+└── src/
+    ├── assets/
+    │   └── images/         # تصاویر استودیویی محلی محصولات
+    ├── components/
+    │   ├── BrandExperienceSection.tsx
+    │   ├── CartDrawer.tsx
+    │   ├── CollectionSection.tsx
+    │   ├── FeaturedSection.tsx
+    │   ├── Header.tsx
+    │   ├── HeroRackShowroom.tsx
+    │   ├── InspectionModal.tsx
+    │   ├── JacketImage.tsx
+    │   ├── NewsletterFooter.tsx
+    │   ├── Overlays.tsx
+    │   └── index.ts
+    ├── data/
+    │   └── products.ts     # کاتالوگ محصولات و دسته‌بندی‌ها
+    ├── types/
+    │   └── shop.ts         # تایپ‌های TypeScript
+    ├── utils/
+    │   ├── format.ts       # فرمت‌دهی قیمت و اعداد فارسی
+    │   └── storage.ts      # مدیریت امن localStorage
+    ├── App.tsx
+    ├── index.css           # توکن‌های طراحی Tailwind v4
+    ├── main.tsx
+    └── vite-env.d.ts
+```
+
+## اجرا در سیستم لوکال
+
+```bash
+npm install
+npm run dev
+```
+
+## ساخت نسخه نهایی (Production Build)
+
+```bash
+npm run lint
+npm run build
+npm run preview
+```
+
+## تکنولوژی‌های استفاده‌شده
+
+- **React 19** + **TypeScript**
+- **Vite 8**
+- **Tailwind CSS v4**
+- **Three.js**
+- **Lucide React**
