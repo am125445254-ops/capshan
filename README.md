@@ -62,6 +62,15 @@ npm run build
 npm run preview
 ```
 
+## انتشار روی GitHub Pages
+
+این پروژه از `Vite` و `TypeScript` استفاده می‌کند، بنابراین نباید مستقیم از شاخه `main` (فایل خام `index.html`) روی GitHub Pages اجرا شود. برای انتشار خودکار:
+
+1. پروژه را به گیت‌هاب Push کنید (ورک‌فلو آماده در `.github/workflows/deploy.yml` قرار دارد).
+2. در گیت‌هاب به مسیر **Settings → Pages** بروید.
+3. در بخش **Build and deployment → Source** گزینه **GitHub Actions** را انتخاب کنید.
+4. پس از اتمام اجرای اکشن در تب **Actions**، سایت روی آدرس `https://<username>.github.io/<repo-name>/` بالا می‌آید.
+
 ## تکنولوژی‌های استفاده‌شده
 
 - **React 19** + **TypeScript**
